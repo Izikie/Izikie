@@ -3,10 +3,6 @@
   <img align="right" src="https://gitviews.com/user/izikie.svg?style=modern&label=Views" alt="GitHub Views" height="32" />
 </h1>
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=88C0D0&width=435&lines=Full-stack+%26+desktop+dev;Svelte+%2B+Tauri+%2B+TypeScript;Always+building+something+new" alt="Typing SVG" />
-</p>
-
 ### About Me
 
 🏳️‍⚧️
