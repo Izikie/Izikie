@@ -1,11 +1,7 @@
-<table>
-  <tr>
-    <td><h1 align="left">Hi, I'm izikie 👋</h1></td>
-    <td align="right" valign="middle">
-      <img src="https://gitviews.com/user/izikie.svg?style=modern&label=Views" alt="GitHub Views" />
-    </td>
-  </tr>
-</table>
+<h1 align="left">
+  Hi, I'm izikie 👋
+  <img align="right" src="https://gitviews.com/user/izikie.svg?style=modern&label=Views" alt="GitHub Views" height="32" />
+</h1>
 
 ### About Me
 
