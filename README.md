@@ -1,17 +1,8 @@
-<h1 align="left">Hi :3</h1>
+<h1 align="left"></h1>
 
 ###
 
 <img align="right" src="https://profile-counter.glitch.me/izikie/count.svg?"  />
-
-###
-
-<h3 align="left">About Me</h3>
-
-###
-
-<p align="left">I'm just a little silly transbian :3</p>
-<p align="left">Waman are cool >3.</p>
 
 ###
 
@@ -20,7 +11,7 @@
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,svelte,tailwind,tauri,java,kotlin,py,lua,bun,linux,windows&perline=7"/>
+  <img src="https://skilitlicons.dev/icons?i=html,css,js,ts,svelte,tailwind,tauri,java,kotlin,py,lua,bun,linux,windows&perline=7"/>
 </div>
 
 ###
