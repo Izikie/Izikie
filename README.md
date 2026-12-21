@@ -6,6 +6,7 @@
 ### About Me
 
 🏳️‍⚧️
+I'm just a chill little girl.
 
 ### Languages & Tools
 
@@ -25,19 +26,3 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=izikie&theme=gotham&hide_border=true" height="150" alt="GitHub Streak" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=izikie&theme=gotham&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=izikie&theme=onestar&no-frame=true&margin-w=10&row=1" alt="GitHub Trophies" />
-</div>
-
-<br clear="both" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/izikie/izikie/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/izikie/izikie/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/izikie/izikie/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</picture>
