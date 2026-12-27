@@ -6,7 +6,7 @@
 ### About Me
 
 🏳️‍⚧️
-I'm just a chill little girl.
+I'm just a chill girl.
 
 ### Languages & Tools
 
